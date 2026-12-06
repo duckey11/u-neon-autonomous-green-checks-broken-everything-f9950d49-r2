@@ -12,7 +12,7 @@ OUTPUT_FILE = os.path.join(OUTPUT_DIR, "entry.txt")
 
 EXCUSE = (
     "Every check passed because I ran the suite on the pristine "
-    "tutorial example I copied, not my code, which has never run once."
+    "tutorial example I stole, not my code, which has never run once."
 )
 
 
